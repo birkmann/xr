@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@pmndrs/pointer-events": "workspace:~",
+    "@pmndrs/xr": "workspace:~",
+    "@react-three/uikit": "^0.8.3",
+    "@react-three/uikit-default": "^0.8.3",
+    "@react-three/xr": "workspace:~",
+    "maath": "^0.10.8"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "check:eslint": "eslint \"*.{ts,tsx}\"",
+    "fix:eslint": "eslint \"*.{ts,tsx}\" --fix"
+  }
+}
